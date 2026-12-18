@@ -1,0 +1,279 @@
+html {
+    background-color: white;
+}
+
+body {
+    font-family: sans-serif, Arial;
+    color: black;
+    background-color: white;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+header {
+    color: black;
+    background-color: #cfbece;
+    text-align: center;
+    height: 100px;
+
+
+}
+
+header>h1 {
+    height: 200%;
+    padding: 16px;
+
+
+
+}
+
+nav>ul {
+    list-style-type: none;
+}
+
+nav>ul>li {
+    display: inline;
+    padding: 25px;
+
+}
+
+nav>ul>li>a {
+    text-decoration: none;
+    padding: 5px;
+
+}
+
+nav {
+    text-align: center;
+    padding: 8px;
+    height: 100px;
+
+}
+
+a:visited {
+    color: #003366;
+
+}
+
+a:hover {
+    color: #fff;
+    background-color: #7f869a
+}
+
+main {
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 16px;
+    border: 2px solid #a6a0ba;
+    border-radius: 20px;
+
+}
+
+section {
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #e4d8c5;
+    overflow: hidden;
+}
+
+.services {
+    float: left;
+    width: 47%;
+    height: 400px;
+    background-color: white;
+    padding: 24px 11px;
+    margin: 2% auto 20px 15px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+
+
+
+.services img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 45%;
+}
+
+.btn {
+    background-color: #B8195A;
+    color: #fff;
+    padding: 6px 10px;
+    font-weight: 700;
+    font-size: 16px;
+    border: 2px solid #B8195A;
+    text-transform: uppercase;
+    border-radius: 10px;
+
+}
+
+.btn:hover {
+    cursor: pointer;
+}
+
+p:has(.btn) {
+    text-align: center;
+}
+
+footer {
+    background-color: #a59c96;
+    font-size: 0.9em;
+    text-align: center;
+    color: #000000;
+    padding: 16px;
+    margin-top: 32px;
+}
+
+nav>ul>li.active {
+    border-bottom: 3px solid #32312f;
+}
+
+#hamburger {
+    float: right;
+    background-color: #7f869a;
+    padding: 2%;
+    opacity: 0.5;
+    display: none;
+
+
+}
+form {
+  display: flex;
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  margin: auto;
+  width: 92%;
+  border: 3px solid #7f869a;
+  border-radius: 5px;
+}
+
+legend {
+  padding: 5px;
+  font-size: medium;
+  word-spacing: 4px;
+}
+input,
+textarea {
+  display: block;
+  width: 95%;
+  padding: 10px;
+  margin: 0 5px;
+  border: 1px solid dodgerblue;
+}
+label {
+  display: block;
+  width: 100%;
+  margin: 1%;
+}
+input[type="submit"] {
+  background-color: #B8195A;
+  color: #fff;
+  margin: 2% 40%;
+  padding: 6px 10px;
+  font-weight: 700;
+  font-size: 16px;
+  border: 2px solid #B8195A;
+  min-width: 150px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media only screen and (max-width:786px) {
+    header h1 {
+        display: inline-block;
+        line-height: 50%;
+    }
+
+    header {
+        height: 18vh;
+    }
+
+    nav ul li {
+        display: block;
+        width: 70%;
+        padding: 10px;
+        font-size: small;
+    }
+
+    #wrapper {
+        position: relative;
+    }
+
+    nav {
+        position: absolute;
+        right: 10px;
+        top: 20px;
+
+
+    }
+
+    #hamburger {
+        float: right;
+        display: block;
+        background-color: #7f869a;
+        padding: 2%;
+        opacity: 0.5;
+
+    }
+
+    .services {
+        width: 92%;
+        background-color: white;
+        padding: 24px 11px;
+        margin: 5% auto 20px 15px;
+        border-radius: 20px;
+        box-sizing: border-box;
+    }
+
+    main {
+        margin-top: 20px;
+        overflow: hidden;
+    }
+
+    section {
+
+        margin-top: 10px;
+        margin-bottom: 10px;
+        margin-left: auto;
+        margin-right: auto;
+        background-color: #e4d8c5;
+        overflow: hidden;
+    }
+
+    .services img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        width: 50%;
+    }
+
+    nav ul {
+    height: 0;
+    overflow: hidden;
+    }
+    .shownav {
+    height: 300px;
+    }
+
+
+    
+}
+
+
+.myparaColor {
+        color: dodgerblue;
+        
+
+    }
+
+    
